@@ -1,0 +1,19 @@
+# Node
+node_modules/
+frontend/node_modules/
+
+# Next.js build
+.next/
+frontend/.next/
+
+# Laravel (kalau ada)
+vendor/
+
+# Env
+.env
+
+# Logs & misc
+*.log
+*.zip
+*.rar
+*.sql
